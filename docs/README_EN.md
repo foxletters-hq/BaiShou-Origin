@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+> **This repository (Origin Archive · Initial Flutter Edition) has fulfilled its historical mission and is now archived as a keepsake.**
+> Heartfelt thanks to everyone who accompanied us from the very beginning of BaiShou and shared invaluable ideas! All original exploratory code and releases are permanently preserved here.
+> - **Active 2.0 Official Open-Source Repository (Windows + Android): [https://github.com/foxletters-hq/BaiShou](https://github.com/foxletters-hq/BaiShou)** (Welcome to star the new main repository and try the all-new 2.0 release!)
+> - **Official Website (High-Speed Downloads & Beginner-Friendly Guides): [https://foxletters.com](https://foxletters.com)**
+
 # 白守 (BaiShou)
 
 > A pure white oath, guarding each other for a lifetime.

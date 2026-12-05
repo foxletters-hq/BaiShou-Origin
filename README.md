@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+> **本仓库（初代起源仓 · 原 Flutter 探索版）已完成历史使命并归档留念。**
+> 衷心感谢每一位在白守诞生之初陪伴我们起步、提出宝贵想法的朋友！所有初代探索代码与发行版均永久保留于此。
+> - **现役 2.0 正式版开源主仓（Windows + Android）：[https://github.com/foxletters-hq/BaiShou](https://github.com/foxletters-hq/BaiShou)**（欢迎前往新主仓点亮 Star 与体验全新版本）
+> - **官方网站（国内满速下载与零基础图文教程）：[https://foxletters.com](https://foxletters.com)**
+
 # 白守 (BaiShou)
 
 > 以纯白誓约，守护彼此一生。

@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+> **本リポジトリ（初代オリジン版・旧 Flutter 探索版）は歴史的使命を終え、記念としてアーカイブされました。**
+> 白守の誕生当初から歩みを共にし、貴重なご意見をお寄せくださったすべての皆さまに心より感謝申し上げます。初代の探索コードおよびリリース版はすべてここに永久保存されます。
+> - **現行 2.0 正式版オープンソース・メインリポジトリ（Windows + Android）：[https://github.com/foxletters-hq/BaiShou](https://github.com/foxletters-hq/BaiShou)**（ぜひ新メインリポジトリに Star を付けて、新しく生まれ変わった 2.0 をお試しください）
+> - **公式サイト（高速ダウンロード＆初心者向け図解ガイド）：[https://foxletters.com](https://foxletters.com)**
+
 # 白守 (BaiShou)
 
 > 純白の誓約で、互いの一生を守り続ける。
